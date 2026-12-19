@@ -21,18 +21,18 @@
 
         <nav>
           <ul class="nav">
-            <li><a href="#" class="nav-link active">Home</a></li>
-            <li><a href="#" class="nav-link">Portfolio</a></li>
-            <li><a href="#" class="nav-link">About me</a></li>
-            <li><a href="#" class="nav-link">Testimonials</a></li>
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+            <li><a href="#about" class="nav-link">About me</a></li>
+            <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
           </ul>
         </nav>
 
-        <a href="#" class="contact-btn">Contact Me</a>
+        <a href="#contact" class="contact-btn">Contact Me</a>
       </div>
     </header>
     <main>
-      <section class="hero">
+      <section class="hero" id="home">
         <div class="container hero-container">
           <div class="hero-content">
             <p class="hero-hello">Hey, I am John</p>
@@ -44,7 +44,7 @@
               Lorem ipsum dolor sit amet, consectetur adipiscing elit.
               Suspendisse varius enim in eros elementum tristique.
             </p>
-            <a href="#" class="main-btn">Get In Touch</a>
+            <a href="#contact" class="main-btn">Get In Touch</a>
           </div>
           <div class="hero-image">
             <img
@@ -66,7 +66,7 @@
               <div>
                 <img src="/images/expertise-1.svg" alt="icon" />
               </div>
-              <h3>Strategy & Direction</h3>
+              <h3>Strategy &amp; Direction</h3>
               <p>
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
                 Suspendisse varius enim in eros elementum tristique.
@@ -76,7 +76,7 @@
               <div>
                 <img src="/images/expertise-1.svg" alt="icon" />
               </div>
-              <h3>Strategy & Direction</h3>
+              <h3>Branding &amp; Logo</h3>
               <p>
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
                 Suspendisse varius enim in eros elementum tristique.
@@ -86,7 +86,7 @@
               <div>
                 <img src="/images/expertise-1.svg" alt="icon" />
               </div>
-              <h3>Strategy & Direction</h3>
+              <h3>UI &amp; UX Design</h3>
               <p>
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
                 Suspendisse varius enim in eros elementum tristique.
@@ -96,7 +96,7 @@
               <div>
                 <img src="/images/expertise-1.svg" alt="icon" />
               </div>
-              <h3>Strategy & Direction</h3>
+              <h3>Webflow Development</h3>
               <p>
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
                 Suspendisse varius enim in eros elementum tristique.
@@ -105,7 +105,78 @@
           </div>
         </div>
       </section>
-      <section class="section section-testimonials">
+      <section class="section section-about" id="about">
+        <div class="container about-container">
+          <div class="about-image">
+            <img src="images/pf-about.png" alt="Джон в чёрном пиджаке" />
+          </div>
+          <div class="about-content">
+            <h4 class="subtitle">About</h4>
+            <h2 class="title">About Me</h2>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              Suspendisse varius enim in eros elementum tristique. Duis cursus,
+              mi quis viverra ornare, eros dolor interdum nulla, ut commodo diam
+              libero vitae erat.
+            </p>
+            <p>
+              Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+              reprehenderit in voluptate velit esse cillum dolore.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-portfolio" id="portfolio">
+        <div class="container">
+          <div class="portfolio-head">
+            <div class="section-titles">
+              <h4 class="subtitle">Recent Projects</h4>
+              <h2 class="title">My Portfolio</h2>
+            </div>
+            <a href="#" class="dribbble-btn">Visit My Dribbble</a>
+          </div>
+
+          <div class="projects">
+            <div class="project-card">
+              <img src="images/pf-project-1.png" alt="Проект Ahuse" />
+              <div class="project-info">
+                <h3>Ahuse</h3>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  Suspendisse varius enim in eros.
+                </p>
+                <a href="#" class="project-link">View in Dribbble &#8599;</a>
+              </div>
+            </div>
+            <div class="project-card">
+              <img src="images/pf-project-2.png" alt="Проект App Dashboard" />
+              <div class="project-info">
+                <h3>App Dashboard</h3>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  Suspendisse varius enim in eros.
+                </p>
+                <a href="#" class="project-link">View in Dribbble &#8599;</a>
+              </div>
+            </div>
+            <div class="project-card">
+              <img src="images/pf-project-3.png" alt="Проект Easy Rent" />
+              <div class="project-info">
+                <h3>Easy Rent</h3>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  Suspendisse varius enim in eros.
+                </p>
+                <a href="#" class="project-link">View in Dribbble &#8599;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-testimonials" id="testimonials">
         <div class="container">
           <div class="section-titles">
             <h4 class="subtitle">Clients Feedback</h4>
@@ -170,6 +241,91 @@
           </div>
         </div>
       </section>
+      <section class="section section-contact" id="contact">
+        <div class="container contact-container">
+          <div class="section-titles contact-titles">
+            <h4 class="subtitle">Get In Touch</h4>
+            <h2 class="title">Contact me</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+
+          <form class="contact-form">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="first-name">First name</label>
+                <input type="text" id="first-name" name="first-name" />
+              </div>
+              <div class="form-field">
+                <label for="last-name">Last name</label>
+                <input type="text" id="last-name" name="last-name" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" />
+              </div>
+              <div class="form-field">
+                <label for="phone">Phone number</label>
+                <input type="tel" id="phone" name="phone" />
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="topic">Choose a topic</label>
+              <select id="topic" name="topic">
+                <option value="">Select one...</option>
+                <option value="design">Product design</option>
+                <option value="branding">Branding</option>
+                <option value="web">Web development</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Type your message..."
+              ></textarea>
+            </div>
+            <div class="form-check">
+              <input type="checkbox" id="terms" name="terms" required />
+              <label for="terms">I accept the terms</label>
+            </div>
+            <button type="submit" class="main-btn submit-btn">Submit</button>
+          </form>
+        </div>
+      </section>
     </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <a href="#home">
+            <img src="/images/logo.png" alt="Logo" />
+          </a>
+          <ul class="nav">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+            <li><a href="#about" class="nav-link">About me</a></li>
+            <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          </ul>
+          <div class="socials">
+            <a href="#" class="social-link">Fb</a>
+            <a href="#" class="social-link">In</a>
+            <a href="#" class="social-link">X</a>
+            <a href="#" class="social-link">Li</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Personal. All Rights Reserved</p>
+          <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookies Settings</a>
+          </div>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
